@@ -1,7 +1,6 @@
-<div align="center">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/readme-header-dark.svg"><img src="assets/readme/readme-header-light.svg" width="880" alt="Document Preparation and Extraction: 14 notebooks from messy PDFs to clean data."></picture></p>
 
-# 📚 Python Document Preparation & Extraction
-### 14 notebooks on turning messy mortgage PDFs and scans into clean, structured data
+<div align="center">
 
 **Step 1 of the [AI-Powered Document Automation Platform](https://github.com/LashawnFofung/AI-Powered-Document-Automation-Platform)** (🏆 Top Performer Award, Top 10%) · Oct 2025 – Jan 2026
 
@@ -10,6 +9,25 @@
 [![AI Portfolio](https://img.shields.io/badge/AI_Portfolio-View-181717?style=flat&logo=github&logoColor=white)](https://github.com/LashawnFofung/AI-Portfolio)
 
 </div>
+
+## Quick Tour
+
+The coral card is the key decision.
+
+<table>
+<tr>
+<td><a href="#module-1--clean--standardize"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-01-clean-standardize-dark.svg"><img src="assets/readme/card-01-clean-standardize-light.svg" width="420" alt="Clean &amp; Standardize: CSV, JSON and text inputs. Module."></picture></a></td>
+<td><a href="#module-2--extract-from-digital-pdfs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-02-extract-from-digital-pdfs-dark.svg"><img src="assets/readme/card-02-extract-from-digital-pdfs-light.svg" width="420" alt="Extract From Digital PDFs: Text, tables and fields. Module."></picture></a></td>
+</tr>
+<tr>
+<td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-03-ocr-for-scans-dark.svg"><img src="assets/readme/card-03-ocr-for-scans-light.svg" width="420" alt="OCR For Scans: Low-quality scanned pages. Module."></picture></td>
+<td><a href="#key-finding-choosing-an-ocr-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-04-choosing-an-ocr-engine-dark.svg"><img src="assets/readme/card-04-choosing-an-ocr-engine-light.svg" width="420" alt="Choosing An OCR Engine: Three engines, one worksheet. Key finding."></picture></a></td>
+</tr>
+<tr>
+<td><a href="#libraries"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-05-libraries-dark.svg"><img src="assets/readme/card-05-libraries-light.svg" width="420" alt="Libraries: PyMuPDF, pdfplumber, OpenCV. Stack."></picture></a></td>
+<td><a href="https://github.com/LashawnFofung/RAG-Pipelines"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/card-06-where-this-led-dark.svg"><img src="assets/readme/card-06-where-this-led-light.svg" width="420" alt="Where This Led: RAG Pipelines, then the MVP. Next."></picture></a></td>
+</tr>
+</table>
 
 ---
 
@@ -47,7 +65,7 @@ flowchart LR
 
 ## Key Finding: Choosing an OCR Engine
 
-*From [Compare 3 OCR Engines on a Mortgage PDF](src/Task_Compare_3_OCR_Engines_on_a_Mortgage_PDF.ipynb), all run on the same [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf)*
+*From [Compare 3 OCR Engines on a Mortgage PDF](src/compare_3_ocr_engines_on_a_mortgage_pdf.ipynb), all run on the same [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf)*
 
 | What the page says | Tesseract read | PaddleOCR read |
 |---|---|---|
@@ -71,9 +89,9 @@ flowchart LR
 | Notebook | What it does | Data | Open |
 |---|---|---|---|
 | [Cleaning Mortgage Loan Data](src/cleaning_mortgage_loan_data.ipynb) | Checks a loan dataset for missing values and removes duplicates with pandas | [bank_loan.csv](data/bank_loan.csv) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/cleaning_mortgage_loan_data.ipynb) |
-| [Work with JSON Data](src/Work_with_JSON_Data.ipynb) | Loads nested JSON and flattens it into a table | [sample.json](data/sample.json) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Work_with_JSON_Data.ipynb) |
-| [Text Cleaning & Standardization](src/Perform_Text_Cleaning_and_Standardization.ipynb) | Normalizes whitespace, case, and punctuation in raw text | [text_sample.txt](data/text_sample.txt) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Perform_Text_Cleaning_and_Standardization.ipynb) |
-| [Enhance a Scanned Document](src/Enhance_a_Scanned_Document_Using_PreProcessing.ipynb) | Cleans a noisy scan with OpenCV: denoising and contrast enhancement (CLAHE, histogram equalization) | [noisy_image_sample.jpg](data/noisy_image_sample.jpg) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Enhance_a_Scanned_Document_Using_PreProcessing.ipynb) |
+| [Work with JSON Data](src/work_with_json_data.ipynb) | Loads nested JSON and flattens it into a table | [sample.json](data/sample.json) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/work_with_json_data.ipynb) |
+| [Text Cleaning & Standardization](src/perform_text_cleaning_and_standardization.ipynb) | Normalizes whitespace, case, and punctuation in raw text | [text_sample.txt](data/text_sample.txt) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/perform_text_cleaning_and_standardization.ipynb) |
+| [Enhance a Scanned Document](src/enhance_a_scanned_document_using_preprocessing.ipynb) | Cleans a noisy scan with OpenCV: denoising and contrast enhancement (CLAHE, histogram equalization) | [noisy_image_sample.jpg](data/noisy_image_sample.jpg) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/enhance_a_scanned_document_using_preprocessing.ipynb) |
 
 ---
 
@@ -82,12 +100,12 @@ flowchart LR
 
 | Notebook | What it does | Data | Open |
 |---|---|---|---|
-| [Python Libraries for Data Extraction](src/Task_Python_Libraries_for_Data_Extraction.ipynb) | Compares PyPDF2, pdfplumber, and PyMuPDF on the same title report | [sample_title_report.pdf](data/sample_title_report.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Python_Libraries_for_Data_Extraction.ipynb) |
-| [Resume Parser with PyMuPDF](src/Task_Resume_Parser_with_PyMuPDF.ipynb) | Extracts text by page, block, and position, then pulls key fields | [sample_resume.pdf](data/sample_resume.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Resume_Parser_with_PyMuPDF.ipynb) |
-| [Extract & Structure Data from Mortgage PDFs](src/Task_Extract_and_Structure_Data_from_Mortgage_PDFs.ipynb) | Captures text with bounding boxes to keep a loan worksheet's layout | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Extract_and_Structure_Data_from_Mortgage_PDFs.ipynb) |
-| [Regular Expressions (Regex)](src/Task_Regular_Expressions_%28Regex%29_Documentation.ipynb) | Captures loan IDs, names, emails, phone numbers, dates, dollar amounts, and addresses, and masks names for privacy | [loan_application.txt](data/loan_application.txt) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Regular_Expressions_%28Regex%29_Documentation.ipynb) |
-| [Table Extraction from a PDF](src/Task_Table_Extraction_From_Sample_PDF.ipynb) | Detects and extracts tables with pdfplumber | [foo.pdf](data/foo.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Table_Extraction_From_Sample_PDF.ipynb) |
-| [Extract Key Fields from the Loan Worksheet](src/Task_Extract_Key_Fields_from_the_Loan_Worksheet.ipynb) | Finds fields like Loan Amount, Interest Rate, and Term using anchor phrases | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Extract_Key_Fields_from_the_Loan_Worksheet.ipynb) |
+| [Python Libraries for Data Extraction](src/python_libraries_for_data_extraction.ipynb) | Compares PyPDF2, pdfplumber, and PyMuPDF on the same title report | [sample_title_report.pdf](data/sample_title_report.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/python_libraries_for_data_extraction.ipynb) |
+| [Resume Parser with PyMuPDF](src/resume_parser_with_pymupdf.ipynb) | Extracts text by page, block, and position, then pulls key fields | [sample_resume.pdf](data/sample_resume.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/resume_parser_with_pymupdf.ipynb) |
+| [Extract & Structure Data from Mortgage PDFs](src/extract_and_structure_data_from_mortgage_pdfs.ipynb) | Captures text with bounding boxes to keep a loan worksheet's layout | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/extract_and_structure_data_from_mortgage_pdfs.ipynb) |
+| [Regular Expressions (Regex)](src/regular_expressions_regex_documentation.ipynb) | Captures loan IDs, names, emails, phone numbers, dates, dollar amounts, and addresses, and masks names for privacy | [loan_application.txt](data/loan_application.txt) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/regular_expressions_regex_documentation.ipynb) |
+| [Table Extraction from a PDF](src/table_extraction_from_sample_pdf.ipynb) | Detects and extracts tables with pdfplumber | [foo.pdf](data/foo.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/table_extraction_from_sample_pdf.ipynb) |
+| [Extract Key Fields from the Loan Worksheet](src/extract_key_fields_from_the_loan_worksheet.ipynb) | Finds fields like Loan Amount, Interest Rate, and Term using anchor phrases | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/extract_key_fields_from_the_loan_worksheet.ipynb) |
 
 ---
 
@@ -96,10 +114,10 @@ flowchart LR
 
 | Notebook | What it does | Data | Open |
 |---|---|---|---|
-| [Text & Bounding Boxes from Scanned PDFs](src/Task_Extracting_Text_%26_Bounding_Boxes_from_Scanned_PDFs.ipynb) | Runs OCR and keeps each word's position on the page | [sample_mortgage_document.pdf](data/sample_mortgage_document.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Extracting_Text_%26_Bounding_Boxes_from_Scanned_PDFs.ipynb) |
-| [Analyze a Scanned PDF (End to End)](src/Task_Analyze_a_Scanned_PDF_%28End_to_End%29.ipynb) | Cleans scanned mortgage pages (denoise, adaptive threshold, upscale), then runs Tesseract | [MTG_10009588.pdf](data/MTG_10009588.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Analyze_a_Scanned_PDF_%28End_to_End%29.ipynb) |
-| [Layout OCR Demo](src/Task_Layout_OCR_Demo.ipynb) | Converts PDF pages to images, runs PaddleOCR, and draws bounding boxes; EasyOCR as an alternative | [Lender Fees Worksheet v2](data/LenderFeesWorksheetNew-2.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Layout_OCR_Demo.ipynb) |
-| [Compare 3 OCR Engines](src/Task_Compare_3_OCR_Engines_on_a_Mortgage_PDF.ipynb) | Tesseract vs. PaddleOCR vs. EasyOCR on the same form, with a written recommendation | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/Task_Compare_3_OCR_Engines_on_a_Mortgage_PDF.ipynb) |
+| [Text & Bounding Boxes from Scanned PDFs](src/extracting_text_and_bounding_boxes_from_scanned_pdfs.ipynb) | Runs OCR and keeps each word's position on the page | [sample_mortgage_document.pdf](data/sample_mortgage_document.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/extracting_text_and_bounding_boxes_from_scanned_pdfs.ipynb) |
+| [Analyze a Scanned PDF (End to End)](src/analyze_a_scanned_pdf_end_to_end.ipynb) | Cleans scanned mortgage pages (denoise, adaptive threshold, upscale), then runs Tesseract | [MTG_10009588.pdf](data/MTG_10009588.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/analyze_a_scanned_pdf_end_to_end.ipynb) |
+| [Layout OCR Demo](src/layout_ocr_demo.ipynb) | Converts PDF pages to images, runs PaddleOCR, and draws bounding boxes; EasyOCR as an alternative | [Lender Fees Worksheet v2](data/LenderFeesWorksheetNew-2.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/layout_ocr_demo.ipynb) |
+| [Compare 3 OCR Engines](src/compare_3_ocr_engines_on_a_mortgage_pdf.ipynb) | Tesseract vs. PaddleOCR vs. EasyOCR on the same form, with a written recommendation | [Lender Fees Worksheet](data/LenderFeesWorksheetNew.pdf) | [Colab](https://colab.research.google.com/github/LashawnFofung/Python-Document-Preparation-and-Extraction/blob/main/src/compare_3_ocr_engines_on_a_mortgage_pdf.ipynb) |
 
 ---
 
@@ -147,3 +165,7 @@ flowchart LR
 **Lashawn Fofung** · Technical Product Manager · [LinkedIn](https://www.linkedin.com/in/lashawnfofung/) · [AI Portfolio](https://github.com/LashawnFofung/AI-Portfolio)
 
 </div>
+
+---
+
+<p align="center"><sub>Built by Lashawn Fofung · LF™ · Learn. Apply. Grow. Repeat.</sub></p>
